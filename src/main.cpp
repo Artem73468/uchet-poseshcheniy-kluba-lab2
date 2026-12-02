@@ -1,13 +1,12 @@
 #include <iostream>
-#include <string>
 
 using namespace std;
 
 int main()
 {
-    cout << "=== Учёт посещений клуба ===" << endl;
-    cout << "Программа запущена успешно!" << endl;
-    cout << "Функция: регистрация посещения клиента." << endl;
+    cout << "=== Club Attendance System ===" << endl;
+    cout << "Program started successfully!" << endl;
+    cout << "Function: client attendance registration." << endl;
 
     return 0;
 }

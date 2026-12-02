@@ -1,4 +1,5 @@
-@startuml
+@startuml usecase
+activate
 title Use Case диаграмма «Учёт посещений клуба»
 
 left to right direction
@@ -25,24 +26,23 @@ rectangle "Информационная система\n«Учёт посеще�
   usecase "Сохранение\nпосещения" as SaveVisit
 }
 
-Admin --> Login
-Admin --> Register
-Admin --> Subscription
-Admin --> Visit
-Admin --> Check
-Admin --> History
-Admin --> Search
-Admin --> Reports
+Admin -- Login
+Admin -- Register
+Admin -- Subscription
+Admin -- Visit
+Admin -- Check
+Admin -- History
+Admin -- Search
+Admin -- Reports
+Client -- MySubscription
+Client -- History
 
-Client --> MySubscription
-Client --> History
+Manager -- Statistics
+Manager -- Reports
 
-Manager --> Statistics
-Manager --> Reports
+Login .. Auth : <<include>>
+Subscription .. Validity : <<include>>
+Subscription .. SaveVisit : <<include>>
+History .. MySubscription : <<extend>>
 
-Login ..> Auth : <<include>>
-Subscription ..> Validity : <<include>>
-Subscription ..> SaveVisit : <<include>>
-MySubscription ..> History : <<extend>>
-
-@enduml
+@endumlв
